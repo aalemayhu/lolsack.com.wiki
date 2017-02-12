@@ -7,7 +7,7 @@ server {
 
 	server_name lolsack.com;
 
-	root /home/scanf/web/lolsack.com/public;
+	root /home/scanf/web/lolsack.com;
 	index index.html;
 	error_log  /home/scanf/web/lolsack.com/log/error.log;
 	access_log  /home/scanf/web/lolsack.com/log/access.log;
